@@ -1,0 +1,6 @@
+streamlit>=1.30
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+# opsional, hanya untuk validasi silang di tests/ (mesin utama tidak memerlukannya):
+scikit-fuzzy>=0.4.2

@@ -1,0 +1,13 @@
+id,skenario,nilai,penghasilan,tanggungan,ekspektasi
+1,Semua input rendah,30,1.0,0,Tidak Layak
+2,Semua input sedang,70,6.0,4,Dipertimbangkan
+3,Semua input tinggi,95,12.0,9,Layak
+4,Input minimum,0,0.0,0,Tidak Layak
+5,Input maksimum,100,15.0,10,Layak
+6,Akademik tinggi penghasilan rendah,95,1.0,2,Layak
+7,Akademik tinggi tanggungan tinggi,92,8.0,9,Layak
+8,Akademik rendah penghasilan tinggi,35,13.0,2,Tidak Layak
+9,Kombinasi ekstrem (akademik maks penghasilan maks tanggungan min),100,15.0,0,Dipertimbangkan
+10,Kombinasi ekstrem (akademik min kebutuhan finansial maks),0,0.0,10,Dipertimbangkan
+11,Kombinasi normal (contoh dosen),82,3.5,4,Layak
+12,Kombinasi normal (peralihan antarhimpunan),60,4.0,3,Tidak Layak
